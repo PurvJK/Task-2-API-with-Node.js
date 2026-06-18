@@ -34,11 +34,11 @@ Deletes an item.
 
 ## Testing with Postman
 
-<img src="images/1.png" width="300">
+<img src="images/1.png" width="500">
 
 ### 1. GET All Items
 
-<img src="images/2.png" width="300">
+<img src="images/2.png" width="500">
 
 ### 2. POST Create Item
 
@@ -49,14 +49,14 @@ Deletes an item.
    "completed": true
 }
 ```
-<img src="images/4.png" width="300">
+<img src="images/4.png" width="500">
 
 ### 3. GET One Item
 
 1. Select the `GET One Item` request.
 2. Paste the `id` from the created item into the `itemId` variable.
 
-<img src="images/3.png" width="300">
+<img src="images/3.png" width="500">
 
 ### 4. PATCH Update Item
 
@@ -66,7 +66,7 @@ Deletes an item.
    "completed": true
 }
 ```
-<img src="images/6.png" width="300">
+<img src="images/6.png" width="500">
 
 
 ### 5. DELETE Item
@@ -76,7 +76,7 @@ Deletes an item.
 3. Click `Send`.
 4. The API should return `204 No Content`.
 
-<img src="images/5.png" width="300">
+<img src="images/5.png" width="500">
 
 If you prefer to test manually, use `http://localhost:7000/api/items` as the base URL.
 
