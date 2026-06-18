@@ -1,0 +1,24 @@
+{
+  "name": "task-2-api-with-node-js",
+  "version": "1.0.0",
+  "description": "Simple REST API built with Node.js and Express for Postman testing.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "rest-api",
+    "postman"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
